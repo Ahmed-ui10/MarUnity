@@ -1,0 +1,18 @@
+import 'package:flutter/material.dart';
+
+/// Predefined Application Themes supporting dynamic light/dark switches.
+class AppTheme {
+  static ThemeData get lightTheme {
+    return ThemeData(
+      colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple, brightness: Brightness.light),
+      useMaterial3: true,
+    );
+  }
+
+  static ThemeData get darkTheme {
+    return ThemeData(
+      colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple, brightness: Brightness.dark),
+      useMaterial3: true,
+    );
+  }
+}
